@@ -1,5 +1,5 @@
 Brainfunct is a programming language based on brainf***. It has many "enhanced" features such as more loops, multiple tapes, and functions!
-Features (not in normal BF):
+Features (not in normal BF, will add pages with more detail later):
 
 (code): loop over the input
 
